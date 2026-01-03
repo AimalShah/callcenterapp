@@ -3,7 +3,7 @@
  * Base URL: http://localhost:5259/api
  */
 
-const API_BASE_URL = 'https://callcenterapi-production.up.railway.app/api/';
+const API_BASE_URL = 'https://callcenterapi-production.up.railway.app/api';
 
 class ApiClient {
   constructor() {
