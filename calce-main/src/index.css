@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-800 font-sans min-h-screen overflow-x-hidden;
+  }
+}
+
+@layer components {
+  /* Redefining glass-panel to be a standard White Card for the new theme */
+  .glass-panel {
+    @apply bg-white border border-gray-200 shadow-sm rounded-xl transition-all duration-300;
+  }
+  
+  .glass-panel:hover {
+    @apply shadow-md border-gray-300;
+  }
+
+  /* Utility for standard page headers */
+  .page-header {
+    @apply text-3xl font-bold text-kp-green mb-2;
+  }
+  
+  .page-sub {
+    @apply text-gray-600;
+  }
+}
